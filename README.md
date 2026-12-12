@@ -8,6 +8,7 @@ I build backend systems whose correctness can be checked, not just claimed.
 
 Delhi NCR, India · B.Tech IT, ABES Engineering College (2027)
 
+[Portfolio](https://portfolio-vert-kappa-9nzq210yer.vercel.app) &nbsp;·&nbsp;
 [Email](mailto:uditsinghchauhan720@gmail.com) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/udit-singh-31382137a/) &nbsp;·&nbsp;
 Open to backend and AI-systems roles, India or remote
@@ -116,7 +117,8 @@ In review: [TraceRoot #2717](https://github.com/traceroot-ai/traceroot/pull/2717
 
 ---
 
-## Earlier work
+## More work
 
+- **[ASSAY](https://github.com/UditSinghChauhan/razorpay-finance-controller)** is a settlement-reconciliation controller, started as a Razorpay AI Buildathon 2026 entry. It matches the gateway report, the bank statement and the merchant ledger into a hash-chained, double-entry shadow ledger, and abstains with a machine-checkable certificate when the evidence allows more than one allocation. The LLM controller can read and escalate but never write to the ledger. 3,702 tests, and the same input replays to the same ledger root hash.
 - **[Nexus](https://github.com/UditSinghChauhan/Nexus-git)** is a Git-style version control system built from scratch, with no git binary and no libgit2. It has SHA-256 content-addressed storage, a commit DAG with BFS merge-base and three-way merge, and an LCS diff engine.
 - **[Syllora](https://github.com/UditSinghChauhan/syllora-edtech)** is a full-stack EdTech marketplace with 36 REST endpoints, three-role RBAC, OTP email verification and HMAC-verified payments. ([live](https://syllora-edtech.vercel.app))
