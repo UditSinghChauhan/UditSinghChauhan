@@ -41,11 +41,11 @@ A price-time priority matching engine, a Postgres write-ahead command log with e
 
 ### [Scout](https://github.com/UditSinghChauhan/scout-agent) — a research agent that has to show its sources
 
-Give it a company and a reason (sales, competitor analysis, interview prep). It plans research around that purpose, cites every claim, verifies its own output, and gets cheaper with use.
+Give it a company and a reason (sales, competitor analysis, interview prep). It plans research around that purpose, cites every claim, verifies its own output, and reuses what earlier runs learned.
 
 - **Hand-written state machine, no agent framework.** Plan → Execute ⇄ Critique → Synthesize → Verify → Reflect, with a budget on every loop.
 - **Verification in code.** Every claim must cite collected evidence, and every number must appear in a cited snippet. Claims that can't be fixed go to *Unknowns*, never into the brief.
-- **Memory that pays for itself.** Verified facts, source-reliability scores and Reflexion-style lessons. A repeated question needed 33% fewer tool calls and 24% fewer tokens (one measured pair).
+- **Memory across runs.** Verified facts, source-reliability scores and Reflexion-style lessons. On a repeated question, tool calls fell in all 6 measured pairs (median 4 fewer); LLM calls and tokens did not fall every time.
 - **Runs on free tiers.** A Groq and Gemini router with failover and a quota ledger. Recorded runs replay offline byte for byte. Page fetches are guarded against SSRF.
 
 **[Live demo](https://scout-agent-bcqfwi4o8mgdxqc3ydjrex.streamlit.app/)** &nbsp;·&nbsp; [Architecture](https://github.com/UditSinghChauhan/scout-agent/blob/main/docs/architecture.md) &nbsp;·&nbsp; [Evals](https://github.com/UditSinghChauhan/scout-agent/blob/main/evals/results.md)
