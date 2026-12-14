@@ -1,6 +1,6 @@
 <div align="center">
 
-# Udit Singh Chauhan
+# Udit Singh
 
 **Software Engineer · Backend & AI Systems**
 
