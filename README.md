@@ -8,7 +8,7 @@ I build backend systems whose correctness can be checked, not just claimed.
 
 Delhi NCR, India · B.Tech IT, ABES Engineering College (2027)
 
-[Portfolio](https://portfolio-vert-kappa-9nzq210yer.vercel.app) &nbsp;·&nbsp;
+[Portfolio](https://udit-singh.vercel.app/) &nbsp;·&nbsp;
 [Email](mailto:uditsinghchauhan720@gmail.com) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/udit-singh-31382137a/) &nbsp;·&nbsp;
 Open to backend and AI-systems roles, India or remote
