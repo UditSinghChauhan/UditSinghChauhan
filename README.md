@@ -32,13 +32,13 @@ A price-time priority matching engine, a Postgres write-ahead command log with e
 - **Deterministic engine.** Limit, market and stop orders, partial fills, stop cascades and self-trade prevention. About 700k commands/s in the engine alone, on one core.
 - **Invariants under test.** Property-based tests check after every random command that money is conserved and the book never crosses. The live server re-runs the audit on every health check.
 - **Durable through replay.** Commands are logged before they're applied, so a restart replays to the identical state. One writer is enforced by a database lock that deploys hand over between instances.
-- **Verifiable by anyone.** The [replay page](https://marketlab-app.onrender.com/replay) re-runs the session in your browser and compares state hashes with the server.
+- **Verifiable by anyone.** The [replay page](https://udit-singh.vercel.app/demo/marketlab-replay) re-runs the session in your browser and compares state hashes with the server.
 
-**[Live demo](https://marketlab-app.onrender.com)** &nbsp;·&nbsp; [9 ADRs](https://github.com/UditSinghChauhan/MarketLab#design-decisions) &nbsp;·&nbsp; [Architecture](https://github.com/UditSinghChauhan/MarketLab#architecture)
+**[Live demo](https://udit-singh.vercel.app/demo/marketlab)** &nbsp;·&nbsp; [9 ADRs](https://github.com/UditSinghChauhan/MarketLab#design-decisions) &nbsp;·&nbsp; [Architecture](https://github.com/UditSinghChauhan/MarketLab#architecture)
 
 `TypeScript` `Fastify` `PostgreSQL` `SSE` `React 19` `fast-check` `Playwright`
 
-<a href="https://marketlab-app.onrender.com"><img src="https://raw.githubusercontent.com/UditSinghChauhan/MarketLab/main/docs/screenshots/terminal.png" alt="MarketLab trading terminal: candlestick chart, order book, order ticket and positions" width="100%"></a>
+<a href="https://udit-singh.vercel.app/demo/marketlab"><img src="https://raw.githubusercontent.com/UditSinghChauhan/MarketLab/main/docs/screenshots/terminal.png" alt="MarketLab trading terminal: candlestick chart, order book, order ticket and positions" width="100%"></a>
 
 ### [Scout](https://github.com/UditSinghChauhan/scout-agent) — a research agent that has to show its sources
 
@@ -62,7 +62,7 @@ Ingests postings from public ATS and job-board APIs, decides which a final-year 
 - **A measured ranking fix.** A day-seeded tie-break replaced a queue that served the same ten rows forever.
 - **A contract-first API.** OpenAPI 3.1 generates the Zod validators and React Query hooks. 1,146 Vitest tests and 12 Playwright specs.
 
-**[Live app](https://careerradar-34ec.onrender.com/)** &nbsp;·&nbsp; [Read-only demo](https://careerradar-34ec.onrender.com/demo) &nbsp;·&nbsp; [Engineering decisions](https://github.com/UditSinghChauhan/CareerRadar#engineering-decisions)
+**[Live app](https://udit-singh.vercel.app/demo/careerradar)** &nbsp;·&nbsp; [Read-only demo](https://udit-singh.vercel.app/demo/careerradar-demo) &nbsp;·&nbsp; [Engineering decisions](https://github.com/UditSinghChauhan/CareerRadar#engineering-decisions)
 
 `TypeScript` `Express 5` `PostgreSQL` `Drizzle` `Clerk`
 
